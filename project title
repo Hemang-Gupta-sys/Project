@@ -1,0 +1,10 @@
+Column Entry
+Project Title Hybrid Ensemble Fault Detection and Yield Prediction for Semiconductor Manufacturing
+Domain / Industry Smart Manufacturing (Semiconductor)
+Problem Statement Semiconductor fabrication produces hundreds of sensor readings per wafer lot, but only a small fraction of lots fail in-line quality tests, and most sensors carry noise or missing values. This project detects failing lots early from high-dimensional, imbalanced, incomplete process data. It combines feature selection with an ensemble model to improve fault-detection recall and F1 over a baseline classifier, which reduces scrap and testing cost.
+Dataset Name and Source Link SECOM (Semiconductor Manufacturing) Dataset, UCI Machine Learning Repository: https://archive.ics.uci.edu/dataset/179/secom (1,567 samples, 590 sensor features, pass/fail labels)
+ML Technique / Model Baseline: Logistic Regression / Random Forest on all features. Proposed: a hybrid pipeline with median/KNN imputation, Boruta or PCA feature selection, SMOTE or class weighting for imbalance, and a stacking ensemble (XGBoost + LightGBM + Random Forest). Evaluated with Recall, F1, PR-AUC and the confusion matrix.
+Tech Stack Python, Pandas, NumPy, Scikit-learn, imbalanced-learn, XGBoost, LightGBM, SHAP, Matplotlib/Seaborn, Google Colab/Jupyter, optionally Streamlit for the demo
+
+
+Research paper: https://apem-journal.org/Archives/2025/APEM20-4_458-474.pdf
